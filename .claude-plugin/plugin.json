@@ -1,0 +1,14 @@
+{
+  "name": "repo-to-resume",
+  "displayName": "Repo to Resume",
+  "version": "1.0.0",
+  "description": "Turn a codebase into evidence-backed, role-tailored resume bullets.",
+  "author": {
+    "name": "Noah",
+    "url": "https://github.com/noahnghg"
+  },
+  "homepage": "https://github.com/noahnghg/repo-to-resume",
+  "repository": "https://github.com/noahnghg/repo-to-resume",
+  "license": "MIT",
+  "keywords": ["resume", "cv", "portfolio", "career", "ats", "job-search"]
+}

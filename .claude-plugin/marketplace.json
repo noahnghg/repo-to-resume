@@ -1,0 +1,17 @@
+{
+  "name": "noahnghg",
+  "description": "Claude Code plugins by noahnghg",
+  "owner": {
+    "name": "Noah",
+    "url": "https://github.com/noahnghg"
+  },
+  "plugins": [
+    {
+      "name": "repo-to-resume",
+      "source": "./",
+      "description": "Turn a codebase into evidence-backed, role-tailored resume bullets.",
+      "category": "productivity",
+      "tags": ["resume", "portfolio", "career"]
+    }
+  ]
+}
